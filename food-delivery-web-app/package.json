@@ -1,0 +1,8 @@
+{
+  "name":"food-delivery-web-app",
+  "private":true,
+  "version":"1.0.0",
+  "scripts":{"dev":"concurrently \"npm run server\" \"npm run client\"","client":"vite --config client/vite.config.js","server":"node server/index.js"},
+  "dependencies":{"cors":"^2.8.5","express":"^4.21.2","jsonwebtoken":"^9.0.2","mongoose":"^8.9.5","react":"^18.3.1","react-dom":"^18.3.1"},
+  "devDependencies":{"@vitejs/plugin-react":"^4.3.4","concurrently":"^9.1.2","vite":"^6.0.7"}
+}
